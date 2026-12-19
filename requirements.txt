@@ -1,0 +1,6 @@
+bcrypt==5.1.0
+markdown-it-py==4.4.0
+mdurl==0.1.2
+mysql-connector-python==26.10.0
+Pygments==2.21.0
+rich==15.0.0
